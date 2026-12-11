@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maison Lumen | Art gallery and concept store</title>
+  <meta name="description" content="Maison Lumen is a gallery and concept store for prints, ceramics, books and design objects inspired by masterworks from The Met's Open Access collection.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Maison Lumen</a>
+    <nav aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="exhibitions.html">Exhibitions</a></li>
+        <li><a href="artists.html">Artists</a></li>
+        <li><a href="visit.html">Visit</a></li>
+        
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="home">
+
+    <!-- a pausecheckbox, so it works with the keyboard and screen readers. -->
+    <input class="pause-box sr-only" type="checkbox" id="pause">
+    <label class="pause-label" for="pause">
+      <span class="when-on">Pause background motion</span>
+      <span class="when-off">Play background motion</span>
+    </label>
+
+    <!-- backgroudn drifting artworks 
+         i have made each column list its images twice so the loop has no jump -->
+    <div class="field" aria-hidden="true">
+      <div class="column">
+        <img class="art" src="images/vangogh-wheat-field-cypresses.jpg" alt="">
+        <img class="art" src="images/hokusai-great-wave.jpg" alt="">
+        <img class="art" src="images/ohr-vase-1900.jpg" alt="">
+        <img class="art" src="images/vangogh-wheat-field-cypresses.jpg" alt="">
+        <img class="art" src="images/hokusai-great-wave.jpg" alt="">
+        <img class="art" src="images/ohr-vase-1900.jpg" alt="">
+      </div>
+      <div class="column">
+        <img class="art" src="images/sargent-madame-x.jpg" alt="">
+        <img class="art" src="images/cameron-julia-jackson.jpg" alt="">
+        <img class="art" src="images/ohr-vase-sponged.jpg" alt="">
+        <img class="art" src="images/sargent-madame-x.jpg" alt="">
+        <img class="art" src="images/cameron-julia-jackson.jpg" alt="">
+        <img class="art" src="images/ohr-vase-sponged.jpg" alt="">
+      </div>
+      <div class="column">
+        <img class="art" src="images/vangogh-cypresses.jpg" alt="">
+        <img class="art" src="images/cameron-mountain-nymph.jpg" alt="">
+        <img class="art" src="images/vangogh-irises.jpg" alt="">
+        <img class="art" src="images/vangogh-cypresses.jpg" alt="">
+        <img class="art" src="images/cameron-mountain-nymph.jpg" alt="">
+        <img class="art" src="images/vangogh-irises.jpg" alt="">
+      </div>
+      <div class="column">
+        <img class="art" src="images/cameron-charles-hay-cameron.jpg" alt="">
+        <img class="art" src="images/ohr-vase-yellow-black.jpg" alt="">
+        <img class="art" src="images/hokusai-great-wave.jpg" alt="">
+        <img class="art" src="images/cameron-charles-hay-cameron.jpg" alt="">
+        <img class="art" src="images/ohr-vase-yellow-black.jpg" alt="">
+        <img class="art" src="images/hokusai-great-wave.jpg" alt="">
+      </div>
+    </div>
+
+    <div class="hero">
+      <h1>Maison Lumen</h1>
+      <p>A gallery and concept store for prints, ceramics and design objects, inspired by masterworks from The Metropolitan Museum of Art.</p>
+      <a class="button" href="exhibitions.html">See current exhibition</a>
+    </div>
+  </main>
+  <script src="cart.js" defer></script>
+</body>
+</html>

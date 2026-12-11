@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visit | Maison Lumen</title>
+  <meta name="description" content="Opening hours, access information and a booking form for Maison Lumen.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Maison Lumen</a>
+    <nav aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="exhibitions.html">Exhibitions</a></li>
+        <li><a href="artists.html">Artists</a></li>
+        <li><a href="visit.html" aria-current="page">Visit</a></li>
+    </nav>
+  </header>
+
+  <main id="main" class="visit">
+    <h1>Visit</h1>
+    <p class="intro">Admission is free. Book a time if you would like a guided tour or are coming with a group.</p>
+
+    <div class="visit-grid">
+      <div class="visit-info">
+        <section aria-labelledby="hours-title">
+          <h2 id="hours-title">Opening hours</h2>
+          <table class="hours">
+            <thead>
+              <tr><th scope="col">Day</th><th scope="col">Hours</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Monday</th><td>Closed</td></tr>
+              <tr><th scope="row">Tuesday and Wednesday</th><td>10:00 to 18:00</td></tr>
+              <tr><th scope="row">Thursday</th><td>10:00 to 20:00</td></tr>
+              <tr><th scope="row">Friday to Sunday</th><td>10:00 to 18:00</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+       
+      </div>
+
+      <div class="form-box">
+        <h2 id="booking-title">Book a visit</h2>
+
+        <!-- if the form is completd correctlay it displays this-->
+        <div class="success" id="form-success" hidden>
+          <h2 id="success-title" tabindex="-1">Request received</h2>
+          <p id="success-text" role="status"></p>
+          <button type="button" class="form-button" id="book-again">Book another visit</button>
+        </div>
+
+        <form id="booking-form" novalidate aria-labelledby="booking-title">
+
+          <!-- error summary -->
+          <div class="error-summary" id="error-summary" tabindex="-1" aria-labelledby="error-summary-title" hidden>
+            <h3 id="error-summary-title"></h3>
+            <ul id="error-list"></ul>
+          </div>
+
+          <div class="form-row">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error">
+            <p class="field-error" id="name-error" hidden></p>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error">
+            <p class="field-error" id="email-error" hidden></p>
+          </div>
+
+          <div class="form-row">
+            <label for="date">Date of visit</label>
+            <span class="hint" id="date-hint">We are closed on Mondays.</span>
+            <input type="date" id="date" name="date" aria-describedby="date-hint date-error">
+            <p class="field-error" id="date-error" hidden></p>
+          </div>
+
+          <div class="form-row">
+            <label for="time">Time</label>
+            <select id="time" name="time" aria-describedby="time-error">
+              <option value="">Choose a time</option>
+              <option value="10:00">10:00</option>
+              <option value="12:00">12:00</option>
+              <option value="14:00">14:00</option>
+              <option value="16:00">16:00</option>
+            </select>
+            <p class="field-error" id="time-error" hidden></p>
+          </div>
+
+          <div class="form-row">
+            <label for="visitors">Number of visitors</label>
+            <span class="hint" id="visitors-hint">From 1 to 8 people.</span>
+            <input type="number" id="visitors" name="visitors" min="1" max="8" inputmode="numeric" aria-describedby="visitors-hint visitors-error">
+            <p class="field-error" id="visitors-error" hidden></p>
+          </div>
+
+          <fieldset class="form-row" aria-describedby="visit-type-error">
+            <legend>Type of visit</legend>
+            <div class="radio"><input type="radio" id="type-general" name="visit-type" value="general"><label for="type-general">General visit</label></div>
+            <div class="radio"><input type="radio" id="type-tour" name="visit-type" value="tour"><label for="type-tour">Guided tour</label></div>
+            <div class="radio"><input type="radio" id="type-group" name="visit-type" value="group"><label for="type-group">School or group visit</label></div>
+            <p class="field-error" id="visit-type-error" hidden></p>
+          </fieldset>
+
+          <div class="form-row">
+            <label for="access-needs">Access needs (optional)</label>
+            <span class="hint" id="access-hint">For example, a wheelchair space, a sign language interpreter or large-print materials.</span>
+            <textarea id="access-needs" name="access-needs" maxlength="500" aria-describedby="access-hint"></textarea>
+          </div>
+
+          <button type="submit" class="form-button primary">Send request</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script src="cart.js" defer></script>
+  <script src="form.js" defer></script>
+</body>
+</html>

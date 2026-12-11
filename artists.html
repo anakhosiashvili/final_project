@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artists | Maison Lumen</title>
+  <meta name="description" content="The artists shown at Maison Lumen.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Maison Lumen</a>
+    <nav aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="exhibitions.html">Exhibitions</a></li>
+        <li><a href="artists.html" aria-current="page">Artists</a></li>
+        <li><a href="visit.html">Visit</a></li>
+        
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="artists">
+
+    <!-- i made the rooms belong to specific artists, room 1 belongs to artist-1, room 2 to artist-2, and so on. -->
+    <div class="rooms" aria-hidden="true">
+      <div class="room" id="room-1"><img class="art left" src="images/vangogh-wheat-field-cypresses.jpg" alt=""><img class="art right" src="images/vangogh-cypresses.jpg" alt=""></div>
+      <div class="room" id="room-2"><img class="art solo" src="images/hokusai-great-wave.jpg" alt=""></div>
+      <div class="room" id="room-3"><img class="art left" src="images/cameron-julia-jackson.jpg" alt=""><img class="art right" src="images/cameron-mountain-nymph.jpg" alt=""></div>
+      <div class="room" id="room-4"><img class="art left" src="images/ohr-vase-1900.jpg" alt=""><img class="art right" src="images/ohr-vase-sponged.jpg" alt=""></div>
+      <div class="room" id="room-5"><img class="art solo" src="images/sargent-madame-x.jpg" alt=""></div>
+    </div>
+
+    <div class="artist-list">
+      <h1>Represented artists</h1>
+      <ul class="names">
+        <li><a id="artist-1" href="artist-van-gogh.html">Vincent van Gogh<span class="medium">Painting</span></a></li>
+        <li><a id="artist-2" href="artist-hokusai.html">Katsushika Hokusai<span class="medium">Printmaking</span></a></li>
+        <li><a id="artist-3" href="artist-cameron.html">Julia Margaret Cameron<span class="medium">Photography</span></a></li>
+        <li><a id="artist-4" href="artist-ohr.html">George E. Ohr<span class="medium">Ceramics</span></a></li>
+        <li><a id="artist-5" href="artist-sargent.html">John Singer Sargent<span class="medium">Painting</span></a></li>
+      </ul>
+    </div>
+  </main>
+
+  <script src="cart.js" defer></script>
+</body>
+</html>
